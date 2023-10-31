@@ -1,4 +1,5 @@
-Bonne conduite
+### Règles de bonne conduite
+
 Pendant l'intégralité du projet, la bonne conduite de tous les membres du groupe doit suivre les règles présentées ci-dessous :
 
 **Article 1.1** - Assiduité Pour garantir le bon fonctionnement de l'équipe, la présence de chaque membre lors des séances de travail est obligatoire. Les membres de l'équipe doivent se présenter à l'heure au début de chaque séance.
