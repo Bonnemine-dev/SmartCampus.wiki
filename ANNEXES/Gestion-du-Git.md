@@ -7,5 +7,9 @@
 
 ### Architecture des branches du projet 
 
+<div align="center">
+    <img src="../img/git-branches.png" width="800">
+</div>
+
 
 
