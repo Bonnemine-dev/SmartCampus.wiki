@@ -25,7 +25,7 @@
 
 ---
 
-### [2] Règles de commit
+### [2] - Règles de commit
 
 Comme expliqué ci-dessus, les commit/push sur les branches `dev` et `main` doivent obligatoirement être des US ou version totalement terminées et vérifiées par toute l'équipe de développement.
 
