@@ -41,7 +41,7 @@
 
 ---
 
-### Definition of (DoR)
+### Definition of Readey (DoR)
 
 1. **Description de la Tâche** :
    - La tâche est décrite en détail, y compris l'objectif, les exigences et le contexte.
