@@ -4,7 +4,7 @@
 
 #### [Gestion de projet 🗃️](Gestion-de-projet)
 - [Gestion du Git](Gestion-de-projet/Gestion-du-git)
-- [Gestion du Kanban](Gestion-de-projet/Gestion-du-Kanban) (Issues board)
+- [Gestion du Kanban](Gestion-de-projet/Gestion-du-Kanban)
 - [Règles générales](Gestion-de-projet/Regles-generales)
 
 **[Itération 1️⃣](Gestion-de-projet/Iteration-1-GPI)**
