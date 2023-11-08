@@ -5,14 +5,18 @@
 - [Gestion du Kanban](Gestion du Kanban) (Issues board)
 - [Règles générales](Regles generales)
 
+### [Itération 1️⃣](Iteration 1 GPI)
+- User Stories
+- Maquettes
+
 ---
 
 ## [Développement](Developpement)
 
-### Itération 1️⃣
-- 
-- 
--
+### [Itération 1️⃣](Iteration 1 DEV)
+- Entités
+- Routes
+- Relations
 
 ---
 
