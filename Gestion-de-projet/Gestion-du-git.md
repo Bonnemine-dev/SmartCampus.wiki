@@ -1,6 +1,12 @@
+> Cette page permet de définir les règles à respecter pour la gestion du GitLab. 🦊
+
 <div align="center">
     <img src="https://fr.wizcase.com/wp-content/uploads/2022/03/GiTlab-lOGO.png" width="250">
 </div>
+
+---
+
+## Le GitLab 🦊
 
 ---
 

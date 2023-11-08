@@ -1,10 +1,12 @@
+> Cette page définie les règles générales à respecter par tous les membres de l'équipe. 📜
+
 <div align="center">
     <img src="https://t4.ftcdn.net/jpg/05/39/24/01/360_F_539240145_4FbCbseSHoTKGmoUwgejpDf9IOV0nDPN.jpg" width="400">
 </div>
 
 ---
 
-### Règles de bonne conduite
+### Règles de bonne conduite 📜
 
 Pendant l'intégralité du projet, la bonne conduite de tous les membres du groupe doit suivre les règles présentées ci-dessous :
 
