@@ -1,8 +1,8 @@
-### [Page d'accueil 🏠](home)
+#### [Page d'accueil 🏠](home)
 
 ---
 
-#### [Gestion de projet 🗃️](Gestion-de-projet)
+##### [Gestion de projet 🗃️](Gestion-de-projet)
 - [Gestion du Git](Gestion-de-projet/Gestion-du-git)
 - [Gestion du Kanban](Gestion-de-projet/Gestion-du-Kanban) (Issues board)
 - [Règles générales](Gestion-de-projet/Regles-generales)
@@ -13,16 +13,11 @@
 
 ---
 
-#### [Développement 💻](Developpement)
+##### [Développement 💻](Developpement)
 
 **[Itération 1️⃣](Developpement/Iteration-1-DEV)**
 - Entités
 - Routes
 - Relations
-
-**[Itération 2️⃣](Developpement/Iteration-2-DEV)**
-- XXX
-- XXX
--
 
 ---
