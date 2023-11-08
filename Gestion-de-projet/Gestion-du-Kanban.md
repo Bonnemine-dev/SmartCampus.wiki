@@ -1,4 +1,5 @@
-> Cette page définit les règles à respecter pour la gestion du Kanban. 📋
+> Cette page définit les règles à respecter pour la gestion du Kanban. 📋 <br>
+> Lien vers le KanBan du GitLab (Issues Board) [ici](https://forge.iut-larochelle.fr/2023-2024-but-info2-a-sae34/l2/l22/sae3-l22/-/boards)
 
 <div align="center">
     <img src="https://upload.wikimedia.org/wikipedia/commons/b/b4/Abstract_Kanban_Board.svg" width="500">
