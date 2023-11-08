@@ -1,12 +1,10 @@
-# Page d'accueil
+> Vous êtes sur la page d'accueil du wiki du projet SAE3-L22. 🏠
 
-Bienvenue sur le wiki de la SAE3-L22.
-
-## [Gestion de projet](gpi)
-- [Gestion du Git](gpi gestion git)
-- [Gestion du kanban](gpi gestion kanban) (Issues board)
-- [Règles générales](gpi rules)
+## [Gestion de projet](Gestion de projet)
+- [Gestion du Git](Gestion du git)
+- [Gestion du kanban](Gestion du Kanban) (Issues board)
+- [Règles générales](Regles generales)
 
 ---
 
-## [Développement](dev)
+## [Développement](Developpement)
