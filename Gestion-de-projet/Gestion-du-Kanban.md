@@ -9,6 +9,10 @@
 
 ## Le Kanban 📋
 
+[[_TOC_]]
+
+---
+
 ### Colonnes principales 
 
 1. **STUDYING (ÉTUDE)** :
