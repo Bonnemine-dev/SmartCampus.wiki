@@ -8,6 +8,9 @@
 composer require symfony/maker-bundle --dev
 composer require symfony/twig-bundle
 composer require symfony/asset
+composer require --dev orm-fixtures
+composer require --dev doctrine/doctrine-fixtures-bundle
+composer require fakerphp/faker
 ```
 
 Pour installer tout les packages d'un coup en arrivant sur le projet (si nécéssaires) :
@@ -59,14 +62,16 @@ DATABASE_URL="mysql://udbsfapp:pdbsfapp@database:3306/dbsfapp?serverVersion=mari
 
 ### Utiliser les fixtures
 
-Pour utiliser les fictures (c'est-à-dire insérer le jeu de données dans la base), il faut éxécuter les commandes suivantes :
+Pour utiliser les fixtures (c'est-à-dire insérer un jeu de données aléatoire dans la base), il faut éxécuter les commandes suivantes
+En étant dans le répertoire sfapp du container docker : `exec -it but-info2-a-sae3-sfapp bash -c "cd /app/sfapp && exec bash"`
+
 ```bash
-# En étant dans le répertoire sfapp du container :
 php bin/console doctrine:fixtures:load
 ```
+*Si votre jeu de donnée ne vous plait pas vous pouvez toujours relancer la commande et générer un nouveau jeu de données.*
 - Un `composer install` peut parfois être nécéssaire si vous n'avez pas les bons packages d'installés.
 
-Aussi, il faut que vous ayez faire les migrations au préalable :
+Aussi, il faut que vous ayez fait les migrations au préalable :
 ```bash
 php bin/console doctrine:migrations:migrate
 # OU
