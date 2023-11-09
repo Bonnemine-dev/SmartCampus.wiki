@@ -58,19 +58,16 @@
 5. **Branches Git Créées** :
    - Une branche Git distincte est créée pour cette tâche, suivant la convention de nommage appropriée.
 
-6. **Liens Git et Problèmes Associés** :
-   - Les liens vers les branches Git et les problèmes associés sont fournis sur la carte de la tâche.
-
-7. **Priorité** :
+6. **Priorité** :
    - La priorité de la tâche est définie (par exemple, à l'aide d'une étiquette couleur).
 
-8. **Ressources Disponibles** :
+7. **Ressources Disponibles** :
    - Toutes les ressources nécessaires (logiciels, matériel, accès, etc.) sont mises à disposition de l'exécutant.
 
-9. **Dépendances et Obstacles** :
+8. **Dépendances et Obstacles** :
    - Les dépendances avec d'autres tâches ou obstacles potentiels sont identifiés et traités.
 
-10. **Scénario de démonstration** :
+9. **Scénario de démonstration** :
    - Un scénario de démonstration pour les critères d'acceptation, aidant ainsi à comprendre comment la tâche sera évaluée.
 
 ---
