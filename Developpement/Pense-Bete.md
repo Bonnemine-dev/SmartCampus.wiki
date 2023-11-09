@@ -29,6 +29,8 @@ Si le fichier de style ne se met pas à jour, il faut vider le cache de l'applic
 bin/console cache:clear
 ```
 
+Une autre solution plus simple consiste à simplement désactiver le cache dans l'inspecteur de Chrome dans l'onglet Réseau/Network > Désactiver le cache/Disable cache
+
 ---
 
 ### Bug du .env
