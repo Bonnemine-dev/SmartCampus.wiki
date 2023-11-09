@@ -84,16 +84,13 @@
 3. **Critères d'Acceptation Remplis** :
    - Tous les critères d'acceptation définis lors de la phase de définition du prêt sont satisfaits.
 
-4. **Documentation Mise à Jour** :
-   - Toute documentation pertinente, telle que la documentation du code source ou les commentaires, est mise à jour pour refléter les changements apportés.
-
-5. **Branches Git Fusionnées** :
+4. **Branches Git Fusionnées** :
    - Les branches Git sont fusionnées avec succès dans la branche de dev.
 
-6. **Revérification des Bugs** :
+5. **Revérification des Bugs** :
    - Les bugs liés à la tâche ont été revérifiés et ne se reproduisent plus.
 
-7. **Approbation du PO** :
+6. **Approbation du PO** :
    - Le PO a approuvé le travail réalisé et les critères de finition sont validés.
 
 ---
