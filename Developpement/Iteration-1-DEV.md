@@ -22,3 +22,54 @@
 <div align="center">
    <img src="../img/diagram_des_routes.drawio.png" width="700">
 </div>
+
+```
+Page de connexion
+
+URL : /
+Vue : connexion.html.twig
+Contrôleur : ConnexionContrôleur
+Action : connexion()
+
+Accéder à l'espace Chargé de Mission (itération 2)
+
+URL : /charge-de-mission
+Vue : charge-de-mission.html.twig
+Contrôleur : ChargeMissionController
+Action : afficherEspaceChargeMission()
+
+Consulter le plan d'expérimentation
+
+URL : /charge-de-mission/plan-dexperimentation
+Vue : plan-experimentation.html.twig
+Contrôleur : ChargeMissionController
+Action : consulterPlanExperimentation()
+
+Ajouter une expérimentation
+
+URL : /charge-de-mission/ajouter-exp
+Vue : ajouter-exp.html.twig
+Contrôleur : ChargeMissionController
+Action : ajouterExperimentation(SAId)
+
+Supprimer une expérimentation
+
+URL : /charge-de-mission/supprimer-exp
+Vue : supprimer-exp.html.twig
+Contrôleur : ChargeMissionController
+Action : supprimerExperimentation(SAId)
+
+Accéder à l'espace réservé Technicien
+
+URL : /technicien
+Vue : technicien.html.twig
+Contrôleur : TechnicienController
+Action : afficherEspaceTechnicien()
+
+Regarder la liste des souhaits du chargé de mission
+
+URL : /technicien/liste-souhaits
+Vue : liste-souhaits.html.twig
+Contrôleur : TechnicienController
+Action : consulterListeSouhaits()
+```
