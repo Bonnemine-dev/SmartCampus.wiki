@@ -11,6 +11,7 @@ composer require symfony/asset
 composer require --dev orm-fixtures
 composer require --dev doctrine/doctrine-fixtures-bundle
 composer require fakerphp/faker
+composer require form validator
 ```
 
 Pour installer tout les packages d'un coup en arrivant sur le projet (si nécéssaires) :
