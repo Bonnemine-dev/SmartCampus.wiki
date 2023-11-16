@@ -68,4 +68,3 @@ Ci-dessous un tableau pour trouver plus facilement le type de modification (<TYP
 | CONF | Changements concernant les fichiers de configuration |
 | OTHER | Tout autre changements/modifications/ajout qui ne rentre pas dans les catégories précédentes |
 | STYLE | Changement ou ajout liée au style de la page |
-
