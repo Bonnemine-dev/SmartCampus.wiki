@@ -11,6 +11,7 @@ composer require symfony/asset
 composer require --dev orm-fixtures
 composer require --dev doctrine/doctrine-fixtures-bundle
 composer require fakerphp/faker
+composer require form validator
 ```
 
 Pour installer tout les packages d'un coup en arrivant sur le projet (si nécéssaires) :
@@ -28,6 +29,8 @@ Si le fichier de style ne se met pas à jour, il faut vider le cache de l'applic
 ```bash
 bin/console cache:clear
 ```
+
+Une autre solution plus simple consiste à simplement désactiver le cache dans l'inspecteur de Chrome dans l'onglet Réseau/Network > Désactiver le cache/Disable cache
 
 ---
 
