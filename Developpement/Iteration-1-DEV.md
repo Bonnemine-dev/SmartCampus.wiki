@@ -20,7 +20,7 @@
 ### Routes
 
 <div align="center">
-   <img src="../img/diagram_des_routes.drawio.png" width="700">
+   <img src="../img/diagram_des_routes_iteration1.drawio.png" width="700">
 </div>
 
 ```
