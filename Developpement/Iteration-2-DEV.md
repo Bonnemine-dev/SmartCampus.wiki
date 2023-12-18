@@ -10,13 +10,13 @@
 
 <img src="../img/diagramme-entites-v2.png" width="700">
     
-- **Bâtiment** : Un bâtiment possède un nom (comme par exemple "Bâtiment D") et une description donnant plus de détails sur le bâtiment.
+- **Bâtiment** : Un bâtiment possède un **nom** (comme par exemple "Bâtiment D") et une **description** donnant plus de détails sur le bâtiment.
 
-    Salle : Une salle possède un nom (comme par exemple "D004"), un étage (0, 1, 2, 3), un numéro (entre 1 et 7), une orientation (Nord, Sud, Est, Ouest), un nombre de fenêtres, qui est utilisé pour évaluer la taille d'une pièce (pièce à deux fenêtres < pièce à quatre fenêtres), un nombre d'ordinateurs, et le bâtiment auquel elle appartient.
+- **Salle** : Une salle possède un **nom** (comme par exemple "D004"), un **étage** (0, 1, 2, 3), un **numéro** (entre 1 et 7), une **orientation** (Nord, Sud, Est, Ouest), un **nombre de fenêtres**, qui est utilisé pour évaluer la taille d'une pièce (pièce à deux fenêtres < pièce à quatre fenêtres), un **nombre d'ordinateurs**, et le **bâtiment** auquel elle appartient.
 
-    SA : Un système d'acquisition possède un nom (comme par exemple "SA-001"), un état ("en marche", "éteint", "problème") et une valeur booléenne disponible qui est à true s'il est disponible et false s'il n'est pas disponible.
+- **SA** : Un système d'acquisition possède un **nom** (comme par exemple "SA-001"), un **état** ("en marche", "éteint", "problème") et une valeur booléenne **disponible** qui est à true s'il est disponible et false s'il n'est pas disponible.
 
-    Expérimentation : Une expérimentation comprend une salle et un SA, mais aussi une date de demande qui correspond à la date à laquelle le chargé de mission a demandé l'installation de cette expérimentation, une date d'installation pouvant ne pas être donnée dans le cas où l'installation n'a pas encore eu lieu, une date de désinstallation pouvant ne pas être donnée aussi, et un état ("à installer", "installé", "à retirer", "retiré").
+- **Expérimentation** : Une expérimentation comprend une **salle** et un **SA**, mais aussi une **date de demande** qui correspond à la date à laquelle le chargé de mission a demandé l'installation de cette expérimentation, une **date d'installation** pouvant ne pas être donnée dans le cas où l'installation n'a pas encore eu lieu, une **date de désinstallation** pouvant ne pas être donnée aussi, et un **état** ("à installer", "installé", "à retirer", "retiré").
 ---
 
 ### Routes
