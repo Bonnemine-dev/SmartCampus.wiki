@@ -26,7 +26,7 @@
 - [Entités](Developpement/Iteration-2-DEV)
 - [Routes](Developpement/Iteration-2-DEV)
 
-### **Itération :three: **
+### **Itération :three:**
 
 - [Entités](Developpement/Iteration-3-DEV)
 - [Routes](Developpement/Iteration-3-DEV)
