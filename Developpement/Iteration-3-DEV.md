@@ -17,6 +17,8 @@
 - **SA** : Un système d'acquisition possède un **nom** (comme par exemple "SA-001"), un **état** ("en marche", "éteint", "problème") et une valeur booléenne **disponible** qui est à true s'il est disponible et false s'il n'est pas disponible.
 
 - **Expérimentation** : Une expérimentation comprend une **salle** et un **SA**, mais aussi une **date de demande** qui correspond à la date à laquelle le chargé de mission a demandé l'installation de cette expérimentation, une **date d'installation** pouvant ne pas être donnée dans le cas où l'installation n'a pas encore eu lieu, une **date de désinstallation** pouvant ne pas être donnée aussi, et un **état** ("à installer", "installé", "à retirer", "retiré").
+
+- **user** : Cette table correspond au compte utilisateur du technicien et du chargé de mission. On y retrouve donc un **username**, plus souvent dit identifiant dans le langage courant. Nous avons aussi un **rôle** qui définit à quelle page il aura accès. Il possède un **password** ainsi qu'un **plainpassword**. Cela correspond au mot de passe. L'attribut "password" correspond au message haché, et "plainpassword" au mot de passe non haché.
 ---
 
 ### Routes
