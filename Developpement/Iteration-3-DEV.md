@@ -8,7 +8,7 @@
 
 #### Diagramme Entité Associations 
 
-<img src="../img/diagramme-entites-v2.png" width="700">
+<img src="../img/diagramme-entites-v3.png" width="700">
     
 - **Bâtiment** : Un bâtiment possède un **nom** (comme par exemple "Bâtiment D") et une **description** donnant plus de détails sur le bâtiment.
 
