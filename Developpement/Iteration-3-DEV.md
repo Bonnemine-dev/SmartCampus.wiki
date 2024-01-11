@@ -28,109 +28,220 @@
 </div>
 
 ```
-page acceuil
+page acceuil :
+
 URL: /
-Vue : acceuil.html.twig
+Vue : utilisateur/index.html.twig
 Contrôleur : UtilisateurController
 Action : index ()
 
-Page de connexion
+
+page details salle utilisateur :
+
+URL : /utilisateur/{nomsalle}
+Vue : utilisateur/utilisateur-donnees.html.twig
+Contrôleur : UtilisateurController
+Action : utilisateur_donnees(nomsalle)
+
+
+Page de connexion :
 
 URL : /connexion
-Vue : index.html.twig
+Vue : connexion/index.html.twig
 Contrôleur : ConnexionController
 Action : connexion()
 
-Accéder à l'espace Chargé de Mission
 
-URL : /charge-de-mission
-Redirige vers /charge-de-mission/tableau-bord
+route de deconnexion :
 
-Accéder à l'espace Chargé de Mission
+URL : /logout
+Vue : aucune
+Contrôleur : ConnexionController
+Action : logout()
 
-URL : /charge-de-mission/tableau-bord
-Vue : tableau-de-bord.html.twig
-Contrôleur : ChargeMissionController
-Action : afficherEspaceChargeMission()
 
-Consulter le plan d'expérimentation
+page plan d'experimentation chargé de mission :
 
-URL : /charge-de-mission/plan-dexperimentation
-Vue : plan-experimentation.html.twig
+URL : /charge-de-mission/plan-experimentation
+Vue : chargemission/plan-experimentation.html.twig
 Contrôleur : ChargeMissionController
 Action : index()
 
-Afficher la liste des salles ayant une expérimentation
+
+page liste des salles :
 
 URL : /charge-de-mission/liste-salles
-Vue : liste-salles.html.twig
+Vue : chargemission/liste-salles.html.twig
 Contrôleur : ChargeMissionController
-Action : listerSalles()
+Action : index()
 
-Afficher les données d'une salle ayant une expérimentation
 
-URL : /charge-de-mission/liste-salles/detail-salle/{nom-salle}
-Vue : detail-salle.html.twig
-Contrôleur : SalleController
-Action : detailSalle(SAId)
+page tableau de bord :
 
-Ajouter une expérimentation
+URL : /charge-de-mission/tableau-de-bord
+Vue : chargemission/tableau-de-bord.html.twig
+Contrôleur : ChargeMissionController
+Action : cm_tableau_de_bord()
 
-URL : /charge-de-mission/ajouter-experimentation/{nomsalle}
-Vue : ajouter-experimentation.html.twig
-Contrôleur : ExperimentationController
-Action : ajouterExperimentation(SAId)
 
-Supprimer une expérimentation
+page modifier mdp charge de mission : 
 
-URL : /charge-de-mission/supprimer-experimentation{nomsalle}
-Vue : supprimer-experimentation.html.twig
-Contrôleur : ExperimentationController
-Action : supprimerExperimentation(SAId)
+URL : /charge-de-mission/modifier
+Vue : chargemission/modifier.html.twig
+Contrôleur : ChargeMissionController
+Action : modifier()
 
-Regarder la liste des souhaits du chargé de mission
 
-URL : /technicien
-Redirige vers /technicien/liste-souhaits
-
-Regarder la liste des souhaits du chargé de mission
+page plan d'expérimentation technicien : 
 
 URL : /technicien/liste-souhaits
-Vue : liste-souhaits.html.twig
+Vue : technicien/liste-souhaits.html.twig
 Contrôleur : TechnicienController
 Action : index()
 
-Gérer les SA
+
+
+page gestion des sa : 
 
 URL : /technicien/gestion-sa
-Vue : gestion-sa.html.twig
+Vue : technicien/gestion-sa.html.twig
 Contrôleur : TechnicienController
-Action : gestionSa()
+Action : gestion_sa()
 
-Ajouter un SA
+
+
+page modifier mdp technicien : 
+
+URL : /technicien/modifier
+Vue : technicien/modifier.html.twig
+Contrôleur : TechnicienController
+Action : modifier()
+
+
+page ajout d'une salle au plan d'exp : 
+
+URL : /charge-de-mission/plan-experimentation/ajouter-salle/{nomsalle}
+Vue : chargemission/ajouter-salle.html.twig
+Contrôleur : SalleController
+Action : ajout_salle(nomsalle)
+
+
+page  suppression d'une salle au plan d'exp :
+
+URL : /charge-de-mission/plan-experimentation/supprimer-salle/{nomsalle}
+Vue : chargemission/supprimer-salle.html.twig
+Contrôleur : SalleController
+Action : supprimer_salle(nomsalle)
+
+
+page details salle :
+
+URL : /charge-de-mission/liste-salles/details-salle/{nomsalle}
+Vue : salle/details-salle.html.twig
+Contrôleur : SalleController
+Action : details_salle(nomsalle)
+
+
+page historique :
+
+URL : /charge-de-mission/liste-salles/historique/{nomsalle}
+Vue : salle/historique-salle.html.twig
+Contrôleur : SalleController
+Action : historique_salle(nomsalle)
+
+
+page archives :
+
+URL : /charge-de-mission/liste-salles/archives/{nomsalle}
+Vue : salle/archives-salle.html.twig
+Contrôleur : SalleController
+Action : archives_salle(nomsalle)
+
+
+page diagnostic :
+
+URL : /charge-de-mission/liste-salles/diagnostic/{nomsalle?}
+Vue : salle/diagnostic-salle.html.twig
+Contrôleur : SalleController
+Action : diagnostic_salle(nomsalle)
+
+
+route ajout experimentation : 
+
+URL : /charge-de-mission/plan-experimentation/ajout-experimentation/{nomsalle}
+Vue : aucune
+Contrôleur : ExperimentationController
+Action : ajouterExperimentation(nomsalle)
+
+
+route suppression experimentation : 
+
+URL : /charge-de-mission/plan-experimentation/supprimer-experimentation/{nomsalle}
+Vue : aucune
+Contrôleur : ExperimentationController
+Action : supprimerExperimentation(nomsalle)
+
+
+route modification etat exp : 
+
+URL : /technicien/modifier-etat-experimentation/{etat}/{nomsalle}
+Vue : aucune
+Contrôleur : ExperimentationController
+Action : modifierEtatExperimentation(nomsalle,etat)
+
+
+page ajout d'un sa : 
 
 URL : /technicien/gestion-sa/ajouter-sa
-Vue : ajouter-sa.html.twig
+Vue : sa/ajouter-sa.html.twig
 Contrôleur : SAController
-Action : ajouterSa()
-Modifier un SA
+Action : index()
 
-URL : /technicien/gestion-sa/modifier-sa/{nomsa}
-Vue : modifier-sa.html.twig
+
+page suppression d'un sa : 
+
+URL : /technicien/gestion-sa/supprimer-sa/{nomsa}
+Vue : sa/supprimer-sa.html.twig
 Contrôleur : SAController
-Action : modifierSa(SAId)
+Action : supprimer_sa(nomsa)
 
-Modifier un SA
 
-URL : /technicien/gestion-sa/retirer-sa/{nomsa}
-Vue : retirer-sa.html.twig
+route suppression d'un sa : 
+
+URL : /technicien/gestion-sa/suppression-sa/{nomsa}
+Vue : aucune
 Contrôleur : SAController
-Action : retirerSa(SAId)
+Action : valid_supprimer_sa(nomsa)
 
-Voir les données d'un SA
 
-URL : /technicien/gestion-sa/detail-sa/{nomsa}
-Vue : detail-sa.html.twig
+page details sa : 
+
+URL : /technicien/gestion-sa/details-sa/{nomsa}
+Vue : sa/details-sa.html.twig
 Contrôleur : SAController
-Action : detailSa(SAId)
+Action : details_sa(nomsa)
+
+
+route recupération de données : 
+
+URL : /api/captures/{nomsalle?}/{type?}
+Vue : aucune
+Contrôleur : APIController
+Action : index(nomsa=null,type=null)
+
+
+route recupération de données : 
+
+URL : /api/captures/{nomsalle?}/{type?}/{count?}
+Vue : aucune
+Contrôleur : APIController
+Action : index(nomsa=null,type=null,count=null)
+
+
+route recupération de données : 
+
+URL : /api/captures/interval/{nomsalle?}/{type}/{date1}/{date2}
+Vue : aucune
+Contrôleur : APIController
+Action : index(nomsa=null,type,date1,date2)
 ```
