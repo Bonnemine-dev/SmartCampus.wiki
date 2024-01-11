@@ -6,6 +6,6 @@ Lien vers le product backlog : [Cliquez-ici](https://miro.com/app/board/uXjVNehg
 
 ### Maquettes
 
-Lien vers les maquettes : 
+Lien vers les maquettes : [Cliquez-ici](https://miro.com/app/board/uXjVNehg738=/?moveToWidget=3458764570115135287&cot=14)
 
 ---
