@@ -11,6 +11,14 @@
 - [User Stories](Gestion-de-projet/Iteration-1-GPI)
 - [Maquettes](Gestion-de-projet/Iteration-1-GPI)
 
+**Itération 2️⃣**
+- [User Stories](Gestion-de-projet/Iteration-2-GPI)
+- [Maquettes](Gestion-de-projet/Iteration-2-GPI)
+
+**Itération 3️⃣**
+- [User Stories](Gestion-de-projet/Iteration-3-GPI)
+- [Maquettes](Gestion-de-projet/Iteration-3-GPI)
+
 ---
 
 ## [Développement 💻](Developpement)
@@ -21,11 +29,13 @@
 ### **Itération 1️⃣**
 - [Entités](Developpement/Iteration-1-DEV)
 - [Routes](Developpement/Iteration-1-DEV)
-- [Relations](Developpement/Iteration-1-DEV)
 
 ### **Itération :two:**
 - [Entités](Developpement/Iteration-2-DEV)
 - [Routes](Developpement/Iteration-2-DEV)
-- [Relations](Developpement/Iteration-2-DEV)
 
+### **Itération :three:**
+
+- [Entités](Developpement/Iteration-3-DEV)
+- [Routes](Developpement/Iteration-3-DEV)
 ---
