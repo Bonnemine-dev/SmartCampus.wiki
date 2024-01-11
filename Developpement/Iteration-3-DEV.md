@@ -24,7 +24,7 @@
 ### Routes
 
 <div align="center">
-   <img src="../img/diagram_des_routes_iteration2.png" width="700">
+   <img src="../img/diagram_des_routes_iteration3.png" width="700">
 </div>
 
 ```
