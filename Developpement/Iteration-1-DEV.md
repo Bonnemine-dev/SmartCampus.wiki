@@ -1,0 +1,75 @@
+
+
+[[_TOC_]]
+
+---
+
+### Entités 
+
+#### Diagramme Entité Associations 
+
+<img src="../img/diagramme-entites-v1.png" width="700">
+
+- **Batiment** : un bâtiment possède un **nom** (comme par exemple "Bâtiment D") et une **description** donnant plus de détail sur le bâtiments.
+- **Salle** : une salle possède un **nom** (comme par exemple "D004"), un **étage** (0,1,2,3), un **numéro** (entre 1 et 7), une **orientation** (Nord, Sud, Est, Ouest), un **nombre de fenêtre**, qui est utilisé pour évaluer la taille d'une pièce (pièce a deux fenêtre < pièce à 4 fenêtre), un **nombre d'ordinateurs**, et le **bâtiment** auquel elle appartient.
+- **SA** : un système d'acquisition possède un **numéro**, un **nom** (comme par exemple "SA-001") et un **état** ("fonctionnel", "non installé", "anormal", "en panne").   
+- **Experimentation** : une expérimentation comprend une salle et un SA mais aussi une date de demande qui correspond a la date a laquelle le chargé de mission a demander l'installation de cette expérimentation et une date d'installation pouvant ne pas être donnée dans le cas ou l'installation n'a pas encore eu lieu.
+
+---
+
+### Routes
+
+<div align="center">
+   <img src="../img/diagram_des_routes_iteration1.drawio.png" width="700">
+</div>
+
+```
+Page de connexion
+
+URL : /
+Vue : connexion.html.twig
+Contrôleur : ConnexionContrôleur
+Action : connexion()
+
+Accéder à l'espace Chargé de Mission (itération 2)
+
+URL : /charge-de-mission
+Vue : charge-de-mission.html.twig
+Contrôleur : ChargeMissionController
+Action : afficherEspaceChargeMission()
+
+Consulter le plan d'expérimentation
+
+URL : /charge-de-mission/plan-dexperimentation
+Vue : plan-experimentation.html.twig
+Contrôleur : ChargeMissionController
+Action : consulterPlanExperimentation()
+
+Ajouter une expérimentation
+
+URL : /charge-de-mission/ajouter-exp
+Vue : ajouter-exp.html.twig
+Contrôleur : ChargeMissionController
+Action : ajouterExperimentation(SAId)
+
+Supprimer une expérimentation
+
+URL : /charge-de-mission/supprimer-exp
+Vue : supprimer-exp.html.twig
+Contrôleur : ChargeMissionController
+Action : supprimerExperimentation(SAId)
+
+Accéder à l'espace réservé Technicien
+
+URL : /technicien
+Vue : technicien.html.twig
+Contrôleur : TechnicienController
+Action : afficherEspaceTechnicien()
+
+Regarder la liste des souhaits du chargé de mission
+
+URL : /technicien/liste-souhaits
+Vue : liste-souhaits.html.twig
+Contrôleur : TechnicienController
+Action : consulterListeSouhaits()
+```
