@@ -5,6 +5,4 @@
 - [Gestion du kanban](Gestion-de-projet/Gestion-du-Kanban) (Issues board)
 - [Règles générales](Gestion-de-projet/Regles-generales)
 
-[hye](Gestion-de-projet/Gestion-du-Kanban)
-
 ---
